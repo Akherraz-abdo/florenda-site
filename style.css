@@ -1,0 +1,18 @@
+:root { color-scheme: light dark; --ink:#06211e; --subtle:#52615d; --ground:#f1f5f4; --card:#fff; --line:#dde5e3; }
+@media (prefers-color-scheme: dark) { :root { --ink:#fff; --subtle:#bfd6d1; --ground:#06211e; --card:#10332f; --line:#23504a; } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--ground); color:var(--ink); font:17px/1.6 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; overflow-wrap:break-word; }
+main { max-width:680px; margin:0 auto; padding:32px 20px 64px; }
+header { display:flex; align-items:center; gap:12px; margin-bottom:28px; font-weight:700; }
+header img { width:48px; height:48px; border-radius:11px; }
+h1 { font-size:38px; line-height:1.15; letter-spacing:-.02em; margin:0 0 8px; }
+h2 { font-size:22px; line-height:1.3; margin:36px 0 8px; }
+h3 { font-size:17px; margin:0 0 2px; }
+p, ul { margin:0 0 14px; } ul { padding-left:22px; } li { margin-bottom:6px; }
+a { color:inherit; text-underline-offset:3px; }
+.subtle { color:var(--subtle); }
+.card { background:var(--card); border-radius:22px; padding:6px 20px; margin:14px 0; }
+.card section { padding:16px 0; } .card section + section { border-top:1px solid var(--line); } .card p { margin:0; }
+.button { display:inline-block; background:#f5b02e; color:#10211f; padding:12px 24px; border-radius:999px; text-decoration:none; font-weight:600; }
+footer { margin-top:44px; padding-top:12px; border-top:1px solid var(--line); font-size:15px; color:var(--subtle); }
+nav { display:flex; flex-wrap:wrap; gap:0 22px; } nav a { display:inline-block; padding:10px 0; min-height:44px; } nav [aria-current] { font-weight:700; text-decoration:none; }
