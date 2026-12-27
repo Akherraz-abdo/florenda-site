@@ -3,7 +3,7 @@
 Keep the facts in step with Analytics.swift, PurchaseStore.swift and PrivacyView.swift."""
 import html, os, re
 ISSUES = "https://github.com/Akherraz-abdo/florenda-site/issues/new"
-EMAIL = ""  # Shown as the contact when filled in. Left empty until the owner says which address to publish.
+EMAIL = "abdelkarimakherraz@gmail.com"  # The support address customers see.
 NAMES = dict(en="English", es="Español", pt="Português", fr="Français", de="Deutsch", it="Italiano")
 from texts import T
 def rich(s):
